@@ -1,0 +1,6 @@
+data/raw/*.csv
+data/processed/
+reports/*.png
+__pycache__/
+*.egg-info/
+.pytest_cache/

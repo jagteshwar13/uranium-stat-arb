@@ -1,0 +1,14 @@
+seed: 42
+universe:
+  tickers: [CCJ, UEC, URA, DNN, NXE, UUUU]
+  price_col: Last
+  volume_col: Volume
+  min_median_dollar_vol_usd: 1000000
+windows:
+  formation_days: 252
+  trading_days: 63
+  max_half_life_days: 30
+costs:
+  multipliers: [0.0, 1.0, 2.0]
+  annual_borrow_rate: 0.03
+  slippage_bps: 10.0
